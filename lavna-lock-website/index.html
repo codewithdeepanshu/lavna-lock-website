@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAVNA Smart Digital Door Lock</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#home">LAVNA <span>Locks</span></a>
+    <button class="menu-btn" aria-label="Open menu">☰</button>
+    <nav class="nav-menu">
+      <a href="#products">Products</a>
+      <a href="#access">Access Ways</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#info">Support</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">Smart security for hotels, resorts and PGs</p>
+        <h1>Choose Convenient &amp; Secure Locks Here</h1>
+        <p class="hero-text">Premium digital locks with RFID card, mobile app control, emergency key access and long warranty support.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#products">Shop Now</a>
+          <a class="ghost-btn" href="#info">Explore Details</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Digital lock preview">
+        <div class="door-panel"></div>
+        <div class="lock-device floating-lock"><span></span><i></i></div>
+        <div class="shine-card one">RFID</div>
+        <div class="shine-card two">3 Year Warranty</div>
+      </div>
+    </section>
+
+    <section class="product-card reveal" id="products">
+      <div class="left-content">
+        <span class="badge">Best Seller</span>
+        <h2 id="productTitle">LAVNA Smart Digital Door<br>lock for Hotel | Resort | PG<br>LH500</h2>
+
+        <div class="price-row">
+          <span class="discount">-60%</span>
+          <span class="price" id="price">Rs. 5,190.00</span>
+        </div>
+        <p class="old-price" id="oldPrice">Rs. 12,990.00</p>
+
+        <div class="rating-row" id="reviews">
+          <strong>Ratings</strong>
+          <span class="stars">★★★★★</span>
+          <span class="review">(250+ reviews)</span>
+        </div>
+
+        <div class="stats">
+          <div>
+            <p>Sold</p>
+            <h3>5000+</h3>
+          </div>
+          <div>
+            <p>Warranty Period</p>
+            <h3>3 Year</h3>
+          </div>
+        </div>
+
+        <div class="access" id="access">
+          <h3>Access Ways</h3>
+          <div class="access-grid">
+            <span>▣ RFID Card</span>
+            <span>◉ Mobile App Access</span>
+            <span>◌ Manual Key Access</span>
+            <span>⚡ Emergency Power</span>
+          </div>
+        </div>
+
+        <button class="shop-btn">Add to Cart</button>
+      </div>
+
+      <aside class="right-content">
+        <h3>Our Hotel Lock Options</h3>
+        <div class="lock-options">
+          <button class="option" data-product="LH400">
+            <div class="mini-lock dark"><span></span></div>
+            <p>LH400</p>
+          </button>
+          <button class="option active" data-product="LH500">
+            <div class="mini-lock light"><span></span></div>
+            <p>LH500</p>
+          </button>
+          <button class="option" data-product="LH700">
+            <div class="mini-lock gold"><span></span></div>
+            <p>LH700</p>
+          </button>
+        </div>
+
+        <div class="info-box" id="info">
+          <h3>Get More Information?</h3>
+          <p id="desc">LH500 Smart lock for frequent use with reliable protection and power backup, ideal for wooden doors.</p>
+          <button class="outline-btn">Explore Here</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="feature-strip reveal">
+      <div><strong>Free Demo</strong><span>Easy product guidance</span></div>
+      <div><strong>Secure Access</strong><span>RFID + app + manual key</span></div>
+      <div><strong>Fast Support</strong><span>Installation assistance</span></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
